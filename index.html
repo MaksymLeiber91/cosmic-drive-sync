@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COSMIC Drive Sync — Google Диск в Linux</title>
+<style>
+:root { color-scheme: light dark; --ink:#172941; --paper:#f6f9fc; --accent:#006849; --line:#cbd9e3 }
+@media (prefers-color-scheme: dark) { :root { --ink:#e0e8f1; --paper:#101c29; --accent:#76e0b3; --line:#34465a } }
+body { background:var(--paper); color:var(--ink); font: 1.1rem/1.6 system-ui,sans-serif; margin:auto; max-width:44rem; padding:2rem 6vw }
+nav,footer { display:flex; flex-wrap:wrap; gap:.5rem 1.2rem; justify-content:space-between; font-size:.9rem }
+nav { padding-bottom:1.25rem; border-bottom:1px solid var(--line) }
+footer { padding:1rem 0; margin-top:3rem; border-top:1px solid var(--line) }
+h1,h2 { line-height:1.18; letter-spacing:-.025em; text-wrap:balance }
+h1 { font-size:clamp(2rem,6vw,3.3rem); margin:3rem 0 1.3rem }
+h2 { font-size:1.35rem; margin:2rem 0 .5rem }
+p { margin:.6rem 0 1rem }
+a { color:var(--accent); text-underline-offset:.2em }
+</style>
+</head>
+<body>
+<nav><strong><a href="./">COSMIC Drive Sync</a></strong><a href="privacy.html">Конфиденциальность</a></nav>
+<main>
+<h1>COSMIC Drive Sync</h1>
+<p>Личный проект для работы с файлами Google Диска в файловом менеджере COSMIC на Linux. Диски подключаются по запросу через <a href="https://rclone.org/drive/">Rclone</a>.</p>
+<h2>Как это работает</h2>
+<p>Владелец компьютера выбирает учётную запись и подтверждает доступ на странице Google. После этого Rclone показывает папки и файлы Диска в файловом менеджере. При открытии файла содержимое загружается на компьютер, а сохранённые изменения отправляются обратно в Google Диск.</p>
+<h2>Зачем нужен полный доступ к Диску</h2>
+<p>Чтобы открывать и изменять уже существующие файлы, создавать папки, переносить, переименовывать и удалять объекты, Rclone запрашивает разрешение на чтение и запись всего Диска. Доступ только к файлам, созданным приложением, не позволяет показать весь диск.</p>
+<p>Проект используется владельцем для собственных аккаунтов. Этот сайт содержит только описание и <a href="privacy.html">политику конфиденциальности</a>. Вход выполняется через Google на компьютере владельца.</p>
+</main>
+<footer><span>COSMIC Drive Sync · личный проект</span><a href="https://github.com/MaksymLeiber91/cosmic-drive-sync/issues">Связаться с разработчиком</a></footer>
+</body>
+</html>
